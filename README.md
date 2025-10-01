@@ -1,27 +1,64 @@
-# Store
+# 🕹️ Playstation Store - Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.0.
+Este projeto é uma recriação da interface da **Playstation Store**, desenvolvido com **Angular** como parte de um desafio proposto no curso da **DIO.me**.
 
-## Development server
+## 🧾 Sumário
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- [Sobre o projeto](#sobre-o-projeto)  
+- [Pré-requisitos](#pré-requisitos)  
+- [Instalação](#instalação)  
 
-## Code scaffolding
+- [Melhorias futuras](#melhorias-futuras)  
+ 
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 📄 Sobre o projeto
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Neste desafio de projeto, eu recriei a **Playstation Store** utilizando Angular. O foco foi aprender a "pensar da forma Angular", ou seja, aplicar boas práticas como:
 
-## Running unit tests
+- Criação e reutilização de componentes
+- Organização do layout e estrutura do projeto
+- Refatoração de partes do código para maior clareza e manutenibilidade
+- Separação de responsabilidades entre componentes e módulos
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Esse projeto me ajudou a entender melhor como estruturar uma aplicação Angular real, mesmo que simples, aplicando conceitos fundamentais da arquitetura proposta pelo framework.
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## ✅ Pré-requisitos
 
-## Further help
+Para executar o projeto localmente, você precisa ter:
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- **Node.js** instalado (versão ≥ 14)
+- **Angular CLI** instalado globalmente
+- Gerenciador de pacotes como **npm** ou **yarn**
+
+---
+
+## 💡 Melhorias futuras
+
+Esse projeto é uma base que pode ser expandida de várias formas. Aqui estão algumas ideias que pretendo implementar:
+
+✅ Integração com API real para listagem de jogos
+
+✅ Implementar sistema de busca e filtro por nome e categoria
+
+✅ Adicionar responsividade total (mobile/tablet)
+
+✅ Criar componente de carrinho de compras
+
+✅ Melhorar estilização com SCSS modular
+
+✅ Utilizar Angular Material ou Tailwind CSS
+
+✅ Adicionar testes unitários e de integração mais completos
+
+✅ Autenticação de usuário com login e cadastro
+
+---
+
+## 🎓 Projeto do curso Angular Developer - DIO.me
+
+Este repositório foi criado como parte prática do curso de Angular da plataforma DIO.me
+. Durante o desafio, apliquei os conceitos aprendidos para construir uma versão inicial da Playstation Store, explorando o potencial dos componentes, data binding, diretivas e organização modular no Angular.
